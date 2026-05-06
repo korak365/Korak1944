@@ -1,0 +1,24 @@
+{
+    "title": "Input schema of the Lemon8 Content Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "Lemon8 profile or feed pages to start scraping (profile pages, search results, hashtag pages).",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://www.lemon8.com"
+                }
+            ]
+        },
+        "maxRequestsPerCrawl": {
+            "title": "Max Requests per Crawl",
+            "type": "integer",
+            "description": "Maximum number of requests that can be made by this crawler per run.",
+            "default": 100
+        }
+    }
+}
